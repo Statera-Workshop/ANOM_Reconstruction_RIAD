@@ -1,0 +1,17 @@
+{
+ "name": "unsb_riad",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.8818,
+ "chance": 0.5,
+ "first10_loss": 0.08186,
+ "last10_loss": 0.025,
+ "gpu_h": 0.013,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:40",
+ "notes": "RIAD (Zavrtanik et al. 2021): reconstruction by inpainting - random disjoint masks of grid size 2/4/8/16, U-Net inpaints, L2 loss; score = mean error of the image assembled from all masks (Workshop: L2 only, no MSGMS term); 7433 normal train crops, test 6699 (4848 anomalous); 4000 steps; seed 777"
+}
